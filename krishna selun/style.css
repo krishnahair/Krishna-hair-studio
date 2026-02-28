@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: gold;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+section {
+    margin: 30px;
+}
+
+button {
+    background-color: gold;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+}
